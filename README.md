@@ -1,0 +1,2 @@
+# uvk1_aprs_firmware_messenger
+UVK1的APRS模块_类似UVK10PRO的APRS发射功能
