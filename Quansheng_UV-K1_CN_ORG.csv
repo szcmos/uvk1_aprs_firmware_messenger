@@ -1,0 +1,8 @@
+信道号,信道名,接收频率_MHz,频差方向,频差频率_MHz,调制模式,步进_kHz,功率,接收模拟亚音_Hz,发射模拟亚音_Hz,接收数字亚音,发射数字亚音,接收数字亚音极性,发射数字亚音极性,扫描列表,压扩,发射锁定,繁忙信道锁定,频率反转,PTT_ID,DTMF解码,备注
+1,应急直粤V,145.3,,0,FM,12.5,HIGH,,,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
+2,应急继粤V,144.7,+,0.6,FM,12.5,HIGH,,88.5,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
+3,应急直粤U,439,,0,FM,12.5,HIGH,,,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
+4,应急继粤U,439,-,5,FM,12.5,HIGH,,88.5,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
+5,CQ全国V段,145,,0,FM,12.5,HIGH,,,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
+6,CQ全国U段,438.5,,0,FM,12.5,HIGH,,,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
+7,APRS,144.46,,0,FM,12.5,HIGH,,,,,,,OFF,OFF,OFF,OFF,OFF,OFF,OFF,
